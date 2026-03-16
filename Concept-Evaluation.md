@@ -1,4 +1,4 @@
-Pugh Chart 
+# Pugh Chart 
 
 ### Task 1 – Assign Weights to the Objectives
 | Objectives | Weights |
@@ -22,7 +22,7 @@ Pugh Chart
 | **Total** |  | 0 | -4 | -21 | -4 | +15 |
 
 
-Justification for the scores given
+# Justification for the scores given
 
 ### Task 3 – Justification for the Scores Given
 | Design No. | Objective | Score Allocated | Justification for the Score |
