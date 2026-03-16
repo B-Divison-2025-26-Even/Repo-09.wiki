@@ -1,14 +1,9 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h2>PERTINENT INFORMATION ON NEED STATEMENT – PENDULUM CLOCK</h2>
-Sl. No. | Components / Parts Used (Electronics) | Components / Parts Used (Mechanics) | Mechanism / Working Principle Identified | Links
--- | -- | -- | -- | --
-1 | Battery (if quartz type), LED light (optional) | Pendulum, Gears, Escapement, Dial, Hands | Pendulum oscillates with constant time period. Escapement mechanism controls gear rotation and maintains oscillation. | https://youtube.com/shorts/sk-2NTkRH8g
-2 | Arduino Nano / Microcontroller, IR Sensor / Hall Sensor, LED strip / POV LEDs, Resistors, Power supply / Battery, Wires & PCB | Pendulum rod & bob, Frame / Support structure, Pivot / Bearing, Clock body / enclosure, Counterweight | Uses Simple Harmonic Motion of a pendulum. Sensor detects each swing and sends pulses to the microcontroller which calculates time and displays it using POV LEDs. | https://youtu.be/KxoTG1Cfi4o
-3 | Arduino Nano / Microcontroller, IR Sensor / Hall Effect Sensor, LED/LCD Display, RTC Module (optional), Resistors, Breadboard / PCB, Wires, Power Supply | Pendulum bob, Pendulum rod/string, Support frame, Pivot / Bearing, Gear mechanism (optional), Clock hands | Pendulum oscillates in SHM. Sensor detects each swing and microcontroller counts oscillations to calculate seconds, minutes and hours. | https://youtu.be/CLa6n6jDqrU
-4 | Hall Effect Sensor (UGN3503U), Op-Amp (LM358N), NOR Gate (CD4001B), Power MOSFET (IRFD120), Electromagnet Coil, Resistors, Capacitors, Diode, Power Supply | Neodymium Magnet, Pendulum Rod, Pivot / Bearing, Structural Base, Mounting Hardware | Electromagnetic pulse induction: Hall sensor detects magnetic field change and triggers a timed pulse to maintain pendulum oscillation. | https://www.instructables.com/Magnetic-Pendulum-with-hall-effect-sensor
-5 | Battery, Electromagnet / Coil, Hall Effect Sensor, Microcontroller (optional), Transistor | Pendulum rod, Pendulum bob, Pivot, Frame / Stand, Escapement mechanism, Gear train | Based on Simple Harmonic Motion (SHM) where periodic oscillation of pendulum is used to measure time. | https://en.wikipedia.org/wiki/Pendulum
+## PERTINENT INFORMATION ON NEED STATEMENT – PENDULUM CLOCK
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+| Sl No | Electronics Components | Mechanical Components | Mechanism / Working Principle | Link |
+|------|------------------------|----------------------|--------------------------------|------|
+| 1 | Battery (quartz type), LED light (optional) | Pendulum, Gears, Escapement, Dial, Hands | Pendulum oscillates with constant time period. Escapement mechanism controls gear rotation and maintains oscillation. | https://youtube.com/shorts/sk-2NTkRH8g |
+| 2 | Arduino Nano / Microcontroller, IR Sensor / Hall Sensor, LED strip / POV LEDs, Resistors, Power supply, Wires, PCB | Pendulum rod & bob, Frame/support structure, Pivot/bearing, Clock body/enclosure, Counterweight | Uses simple harmonic motion. Sensor detects pendulum swing and microcontroller calculates time and displays using LED POV technique. | https://youtu.be/KxoTG1Cfi4o |
+| 3 | Arduino Nano / Microcontroller, IR Sensor / Hall Effect Sensor, LED/LCD Display, RTC module, Resistors, Breadboard/PCB, Wires, Power supply | Pendulum bob, Pendulum rod/string, Support frame, Pivot/bearing, Gear mechanism (optional), Clock hands | Based on SHM. Sensor detects oscillations, microcontroller counts them and converts into seconds, minutes and hours. | https://youtu.be/CLa6n6jDqrU |
+| 4 | Hall Effect Sensor (UGN3503U), Op-Amp (LM358N), NOR Gate (CD4001B), MOSFET (IRFD120), Electromagnet coil, Resistors, Capacitors, Diode, Power supply | Neodymium magnet, Pendulum rod, Pivot/bearing, Structural base, Mounting hardware | Electromagnetic pulse induction: Hall sensor detects magnetic flux and triggers a pulse to maintain oscillation. | https://www.instructables.com/Magnetic-Pendulum-with-hall-effect-sensor |
+| 5 | Battery, Electromagnet/Coil, Hall Effect Sensor, Microcontroller (optional), Transistor | Pendulum rod, Pendulum bob, Pivot, Frame/stand, Escapement mechanism, Gear train | Simple Harmonic Motion principle where periodic oscillation of pendulum is used to measure time. | https://en.wikipedia.org/wiki/Pendulum |
