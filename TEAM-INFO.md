@@ -1,4 +1,4 @@
-(url)## TEAM INFORMATION
+TEAM INFORMATION
 
 | Sl No. | Name            | Roll No | USN           | Email ID |
 |--------|-----------------|---------|---------------|----------|
