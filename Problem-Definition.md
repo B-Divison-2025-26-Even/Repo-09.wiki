@@ -1,4 +1,4 @@
-Question and Answer
+# Question and Answer
 
 | No. | Questions | Answers | Objective | Function | Constraint |
 |-----|-----------|---------|-----------|----------|------------|
@@ -26,7 +26,7 @@ Question and Answer
 
 # Need Statement: Pendulum Clock
 
-Objectives Identified 
+# Objectives Identified 
 
 | No | Objectives |
 |----|------------|
@@ -53,7 +53,7 @@ Constraints Identified
 | 7 | All components must fit within the compact design |
 
 
-Functions Identified 
+# Functions Identified 
 
 | No | Functions |
 |----|-----------|
@@ -67,7 +67,7 @@ Functions Identified
 | 8 | Monitor stability of pendulum oscillations |
 
 
-Problem Definition
+# Problem Definition
 
 Design a compact and accurate pendulum clock. The clock should be user-friendly, durable, and suitable for home or classroom use, integrating mechanical and electronic (mechatronic) components to monitor pendulum oscillations and reduce time drift.
 The clock must have a maximum size of 1.5 square feet and a development cost below ₹4000. It should operate continuously for at least 3 hours on a single winding or power cycle while maintaining reliable accuracy and minimal time drift due to environmental factors.
