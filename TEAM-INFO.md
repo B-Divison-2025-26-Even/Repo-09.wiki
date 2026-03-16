@@ -7,3 +7,6 @@
 | 3 | PAVAN | 209 | 01fe25bcs190 | 01fe25bcs190@kletech.ac.in |
 | 4 | SHREYOSHI | 205 | 01fe25bcs217 | 01fe25bcs217@kletech.ac.in |
 | 5 | SHREERAKSHA | 254 | 01fe25bcs144 | 01fe25bcs144@kletech.ac.in |
+
+GUIDE : DEEPA BETGERI
+
