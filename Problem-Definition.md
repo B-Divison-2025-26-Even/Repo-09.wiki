@@ -40,7 +40,7 @@
 | 8 | Ensure reliable accuracy during continuous operation |
 
 
-#Constraints Identified 
+# Constraints Identified 
 
 | No | Constraints |
 |----|-------------|
@@ -53,7 +53,7 @@
 | 7 | All components must fit within the compact design |
 
 
-#Functions Identified 
+# Functions Identified 
 
 | No | Functions |
 |----|-----------|
