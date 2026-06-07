@@ -15,4 +15,5 @@
  ##  CRANK ROD
 <img width="630" height="618" alt="WhatsApp Image 2026-06-07 at 8 42 06 PM (3)" src="https://github.com/user-attachments/assets/eabe211c-c6ea-42b0-9517-98c70feda554" /><br>
 ##  ASSEMBLY
-<img width="944" height="754" alt="WhatsApp Image 2026-06-07 at 8 42 06 PM (4)" src="https://github.com/user-attachments/assets/0015e972-6cfe-4dce-92c6-d0a73ccbfa43" /><br>
+<img width="727" height="646" alt="image" src="https://github.com/user-attachments/assets/92e40039-875d-41d6-823d-d98cddb48cca" />
+<br>
