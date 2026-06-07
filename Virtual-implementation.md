@@ -18,4 +18,5 @@
 <img width="727" height="646" alt="image" src="https://github.com/user-attachments/assets/92e40039-875d-41d6-823d-d98cddb48cca" />
 <br>
 ## BOM
-<img width="944" height="1280" alt="WhatsApp Image 2026-06-07 at 9 47 27 PM" src="https://github.com/user-attachments/assets/baaa07d7-b49f-4b68-9d69-9721f3f6d0b2" />
+<img width="944" height="1280" alt="WhatsApp Image 2026-06-07 at 9 47 27 PM" src="https://github.com/user-attachments/assets/5da73a64-ccc6-4661-b690-2aa07826f78b" />
+
