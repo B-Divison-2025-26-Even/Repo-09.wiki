@@ -1,4 +1,4 @@
-# 2D sketches. 
+## ## # 2D sketches. 
    images of all parts with dimensions in Milli meters.
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/cba1effd-d9aa-4a9f-91be-dfc11cac5e10" /><br>
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/457d3e24-3b61-4f23-bb44-a1402307f084" /><br>
@@ -17,5 +17,5 @@
 ##  ASSEMBLY
 <img width="727" height="646" alt="image" src="https://github.com/user-attachments/assets/92e40039-875d-41d6-823d-d98cddb48cca" />
 <br>
-
-
+## BOM
+<img width="944" height="1280" alt="WhatsApp Image 2026-06-07 at 9 47 27 PM" src="https://github.com/user-attachments/assets/baaa07d7-b49f-4b68-9d69-9721f3f6d0b2" />
