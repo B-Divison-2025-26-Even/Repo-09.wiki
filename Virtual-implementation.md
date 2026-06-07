@@ -7,8 +7,8 @@
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/a6f4dc7f-35fc-4eef-9415-b93da8550c77" />
 #  Images of 3D Model of all parts
 ## BOB
-<img width="503" height="545" alt="WhatsApp Image 2026-06-07 at 8 42 06 PM" src="https://github.com/user-attachments/assets/47f561d2-442c-4e18-97ea-89d3e64eb639" />
- PENDULUM ROD
+<img width="503" height="545" alt="WhatsApp Image 2026-06-07 at 8 42 06 PM" src="https://github.com/user-attachments/assets/47f561d2-442c-4e18-97ea-89d3e64eb639" /><br>
+##  PENDULUM ROD
 <img width="508" height="614" alt="WhatsApp Image 2026-06-07 at 8 42 06 PM (1)" src="https://github.com/user-attachments/assets/d4af7542-f931-42c1-bace-8cc4ce817461" />
 CRANK DISK
 <img width="692" height="618" alt="WhatsApp Image 2026-06-07 at 8 42 06 PM (2)" src="https://github.com/user-attachments/assets/d37d2148-db22-4900-a119-d46ac375a384" />
