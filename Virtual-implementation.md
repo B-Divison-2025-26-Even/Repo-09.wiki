@@ -8,11 +8,11 @@
 #  Images of 3D Model of all parts
 ## BOB
 <img width="503" height="545" alt="WhatsApp Image 2026-06-07 at 8 42 06 PM" src="https://github.com/user-attachments/assets/47f561d2-442c-4e18-97ea-89d3e64eb639" />
-## PENDULUM ROD
+ PENDULUM ROD
 <img width="508" height="614" alt="WhatsApp Image 2026-06-07 at 8 42 06 PM (1)" src="https://github.com/user-attachments/assets/d4af7542-f931-42c1-bace-8cc4ce817461" />
-## CRANK DISK
+CRANK DISK
 <img width="692" height="618" alt="WhatsApp Image 2026-06-07 at 8 42 06 PM (2)" src="https://github.com/user-attachments/assets/d37d2148-db22-4900-a119-d46ac375a384" />
-## CRANK ROD
+ CRANK ROD
 <img width="630" height="618" alt="WhatsApp Image 2026-06-07 at 8 42 06 PM (3)" src="https://github.com/user-attachments/assets/eabe211c-c6ea-42b0-9517-98c70feda554" />
-## ASSEMBLY
+ASSEMBLY
 <img width="944" height="754" alt="WhatsApp Image 2026-06-07 at 8 42 06 PM (4)" src="https://github.com/user-attachments/assets/0015e972-6cfe-4dce-92c6-d0a73ccbfa43" />
