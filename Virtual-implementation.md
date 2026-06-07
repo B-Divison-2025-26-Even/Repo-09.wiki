@@ -17,3 +17,5 @@
 ##  ASSEMBLY
 <img width="727" height="646" alt="image" src="https://github.com/user-attachments/assets/92e40039-875d-41d6-823d-d98cddb48cca" />
 <br>
+##BOM
+<img width="944" height="1280" alt="WhatsApp Image 2026-06-07 at 9 47 27 PM" src="https://github.com/user-attachments/assets/e13d17a8-6d3f-45e8-9f62-25b47522132a" />
